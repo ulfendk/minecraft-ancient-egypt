@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "egypt",
+	"version": "${version}",
+	"name": "Ancient Egypt",
+	"description": "Pyramids of great stone blocks, the Sphinx and its secret chamber, hidden tombs, hieroglyphs, mummies and tomb robbers, Medjay guards to hire, the Pharaoh, camels, war chariots, Nile boats, crowns and khopeshes - and Ra, Anubis, Bastet, Ammit and Apophis at and around the Sun Temple.",
+	"authors": [
+		"ulfendk"
+	],
+	"contact": {
+		"homepage": "https://ulfendk.github.io/minecraft-ancient-egypt/",
+		"sources": "https://github.com/ulfendk/minecraft-ancient-egypt",
+		"issues": "https://github.com/ulfendk/minecraft-ancient-egypt/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/egypt/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dk.ulfen.egypt.Egypt"
+		],
+		"client": [
+			"dk.ulfen.egypt.client.EgyptClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*",
+		"geckolib": ">=5.5"
+	}
+}
